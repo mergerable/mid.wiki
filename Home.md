@@ -10,3 +10,12 @@ with the paper house.
 ![Paper Dome Taiwan](http://www.shigerubanarchitects.com/works/2008_paper-dome-taiwan/PDT_02.jpg)
 
 ![Madrid Paper Pavilion](http://www.shigerubanarchitects.com/works/2013_madrid_paper_pavilion/madrid_19.JPG)
+
+We will use either truncated octahedron or Weaire–Phelan structure
+![truncated octahedron](https://upload.wikimedia.org/wikipedia/commons/9/91/Truncated_octahedra.png)
+
+![Weaire-Phelan structure](https://upload.wikimedia.org/wikipedia/commons/1/18/12-14-hedral_honeycomb.png)
+
+Weaire-Phelan exists in natural world as soap foams.
+
+![Soap foams ](https://upload.wikimedia.org/wikipedia/commons/b/b9/Patterned_mold_for_ordered_foams.jpg)
