@@ -11,7 +11,8 @@ with the paper house.
 
 ![Madrid Paper Pavilion](http://www.shigerubanarchitects.com/works/2013_madrid_paper_pavilion/madrid_19.JPG)
 
-We will use either truncated octahedron or Weaire–Phelan structure
+We will use either truncated octahedron or [https://en.wikipedia.org/wiki/Weaire–Phelan_structure](Weaire-Phelan structure)
+
 ![truncated octahedron](https://upload.wikimedia.org/wikipedia/commons/9/91/Truncated_octahedra.png)
 
 ![Weaire-Phelan structure](https://upload.wikimedia.org/wikipedia/commons/1/18/12-14-hedral_honeycomb.png)
